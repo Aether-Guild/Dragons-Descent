@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<ThingDef MayRequire="aelanna.simpleanimalgear" Name="SimpleAnimalGear_BaseSmithable" ParentName="SimpleAnimalGear_Base" Abstract="True">
+		<smeltable>true</smeltable>
+		<recipeMaker>
+			<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+			<workSkill>Crafting</workSkill>
+			<effectWorking>Smith</effectWorking>
+			<soundWorking>Recipe_Smith</soundWorking>
+			<recipeUsers>
+				<li>ElectricSmithy</li>
+				<li>FueledSmithy</li>
+			</recipeUsers>
+		</recipeMaker>
+	</ThingDef>
+<!--
+	<ThingDef Name="SimpleAnimalGear_BaseTailorable" ParentName="SimpleAnimalGear_Base" Abstract="True">
+		<smeltable>true</smeltable>
+		<recipeMaker>
+			<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+			<workSkill>Crafting</workSkill>
+			<effectWorking>Tailor</effectWorking>
+			<soundWorking>Recipe_Tailor</soundWorking>
+			<recipeUsers>
+				<li>ElectricTailoringBench</li>
+				<li>HandTailoringBench</li>
+			</recipeUsers>
+		</recipeMaker>
+	</ThingDef>
+-->
+	<ThingDef MayRequire="aelanna.simpleanimalgear" Name="SimpleAnimalGear_Glittertech" ParentName="SimpleAnimalGear_Base" Abstract="True">
+		<smeltable>false</smeltable>
+	</ThingDef>
+
+    <!-- ============Dragon Plate Armor=========== -->
+
+	<ThingDef MayRequire="aelanna.simpleanimalgear" Name="DD_BaseDragonPlate" ParentName="SimpleAnimalGear_BaseSmithable" Abstract="True">
+		<smeltable>true</smeltable>
+		<graphicData>
+			<texPath>Things/Pawn/Animal/DGear/DPlateBody/DPlateBody</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<recipeMaker>
+			<unfinishedThingDef>UnfinishedMetallicTechArmor</unfinishedThingDef>
+			<researchPrerequisite>PlateArmor</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>7</Crafting>
+			</skillRequirements>
+			<defaultIngredientFilter>
+				<categories>
+					<li>Root</li>
+				</categories>
+			</defaultIngredientFilter>
+		</recipeMaker>
+	</ThingDef>
+
+	<ThingDef MayRequire="aelanna.simpleanimalgear" ParentName="DD_BaseDragonPlate">
+		<defName>DD_DragonPlateArmor</defName>
+		<label>dragon plate armor</label>
+		<description>Overlapping solid plates of armor protecting vulnerable areas of the body. This set of armor is quite heavy, even for a dragon.</description>
+		<possessionCount>1</possessionCount>
+		<graphicData>
+			<drawSize>2.0</drawSize>
+		</graphicData>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costStuffCount>300</costStuffCount>
+		<statBases>
+			<WorkToMake>70000</WorkToMake>
+			<MaxHitPoints>290</MaxHitPoints>
+			<Mass>50</Mass>
+			<DeteriorationRate>2.0</DeteriorationRate>
+		</statBases>
+		<tradeTags>
+			<li>Armor</li>
+		</tradeTags>
+		<comps>
+			<li Class="SimpleAnimalGear.CompProperties_AnimalGear">
+				<requiredTraining>Tameness</requiredTraining>
+				<minBodySize>3.4</minBodySize>
+				<appliedHediff>DD_DragonPlateArmor</appliedHediff>
+				<exclusionTags>
+					<li>Armor</li>
+				</exclusionTags>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<!--  ============Dragon Plate Head=========== -->
+
+	<ThingDef MayRequire="aelanna.simpleanimalgear" Name="DD_BaseDragonHelmet" ParentName="SimpleAnimalGear_BaseSmithable" Abstract="True">
+		<smeltable>true</smeltable>
+		<graphicData>
+			<texPath>Things/Pawn/Animal/DGear/DPlateHead/DPlateHead</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<recipeMaker>
+			<unfinishedThingDef>UnfinishedMetallicTechArmor</unfinishedThingDef>
+			<researchPrerequisite>PlateArmor</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>7</Crafting>
+			</skillRequirements>
+			<defaultIngredientFilter>
+				<categories>
+					<li>Root</li>
+				</categories>
+			</defaultIngredientFilter>
+		</recipeMaker>
+	</ThingDef>
+
+	<ThingDef MayRequire="aelanna.simpleanimalgear" ParentName="DD_BaseDragonHelmet">
+		<defName>DD_DragonPlateHelmet</defName>
+		<label>dragon plate head</label>
+		<description>Solid metal encasing the head and protecting the neck. Slows the dragon down though.</description>
+		<possessionCount>1</possessionCount>
+		<graphicData>
+			<drawSize>1.5</drawSize>
+		</graphicData>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costStuffCount>300</costStuffCount>
+		<statBases>
+			<WorkToMake>70000</WorkToMake>
+			<MaxHitPoints>290</MaxHitPoints>
+			<Mass>50</Mass>
+			<DeteriorationRate>2.0</DeteriorationRate>
+		</statBases>
+		<tradeTags>
+			<li>Armor</li>
+		</tradeTags>
+		<comps>
+			<li Class="SimpleAnimalGear.CompProperties_AnimalGear">
+				<requiredTraining>Tameness</requiredTraining>
+				<minBodySize>3.4</minBodySize>
+				<appliedHediff>DD_DragonPlateHelmet</appliedHediff>
+				<exclusionTags>
+					<li>Head</li>
+				</exclusionTags>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<!--  ============Dragon Saddle=========== -->
+
+	<ThingDef MayRequire="aelanna.simpleanimalgear" Name="DD_DragonSaddle" ParentName="SimpleAnimalGear_BaseTailorable" Abstract="True">
+		<smeltable>true</smeltable>
+		<graphicData>
+			<texPath>Things/Pawn/Animal/DGear/DDSaddle/DDSaddle</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<recipeMaker>
+			<unfinishedThingDef>UnfinishedMetallicTechArmor</unfinishedThingDef>
+			<researchPrerequisite>PlateArmor</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>7</Crafting>
+			</skillRequirements>
+			<defaultIngredientFilter>
+				<categories>
+					<li>Root</li>
+				</categories>
+			</defaultIngredientFilter>
+		</recipeMaker>
+	</ThingDef>
+
+		<ThingDef MayRequire="aelanna.simpleanimalgear" ParentName="DD_DragonSaddle">
+		<defName>DD_DragonSaddle</defName>
+		<label>dragon saddle</label>
+		<description>Saddle for dragon.</description>
+		<possessionCount>1</possessionCount>
+		<graphicData>
+			<drawSize>2.0</drawSize>
+		</graphicData>
+		<stuffCategories>
+			<li>Leathery</li>
+		</stuffCategories>
+		<costStuffCount>150</costStuffCount>
+		<statBases>
+			<WorkToMake>15000</WorkToMake>
+			<MaxHitPoints>90</MaxHitPoints>
+			<Mass>20</Mass>
+			<DeteriorationRate>2.0</DeteriorationRate>
+		</statBases>
+		<tradeTags>
+			<li>Armor</li>
+		</tradeTags>
+		<comps>
+			<li Class="SimpleAnimalGear.CompProperties_AnimalGear">
+				<requiredTraining>Tameness</requiredTraining>
+				<minBodySize>3.4</minBodySize>
+				<appliedHediff>DD_DragonSaddle</appliedHediff>
+				<exclusionTags>
+					<li>Armor</li>
+				</exclusionTags>
+			</li>
+		</comps>
+	</ThingDef>
+	<!--  ============Dragon Senescence Collar=========== -->
+
+	<ThingDef MayRequire="aelanna.simpleanimalgear" Name="DD_SenescenceCollar" ParentName="SimpleAnimalGear_Glittertech" Abstract="True">
+		<smeltable>false</smeltable>
+		<graphicData>
+			<texPath>Things/Pawn/Animal/DGear/DDSenescenceCollar/DDSenescenceCollar</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+	</ThingDef>
+
+	<ThingDef MayRequire="aelanna.simpleanimalgear" ParentName="DD_SenescenceCollar">
+		<defName>DD_SenescenceCollar</defName>
+		<label>senescence collar</label>
+		<description>A glittertech collar created for dragons to get around their incredibly long life cycle.</description>
+		<possessionCount>1</possessionCount>
+		<graphicData>
+			<drawSize>1.5</drawSize>
+		</graphicData>
+		<statBases>
+			<MaxHitPoints>120</MaxHitPoints>
+			<Mass>10</Mass>
+			<DeteriorationRate>0.5</DeteriorationRate>
+		</statBases>
+		<tradeTags>
+			<li>HiTechArmor</li>
+		</tradeTags>
+		<comps>
+			<li Class="SimpleAnimalGear.CompProperties_AnimalGear">
+				<requiredTraining>Tameness</requiredTraining>
+				<minBodySize>3.4</minBodySize>
+				<appliedHediff>DD_SenescenceCollar</appliedHediff>
+				<exclusionTags>
+					<li>Head</li>
+				</exclusionTags>
+			</li>
+
+
+		</comps>
+	</ThingDef>
+	
+</Defs>
