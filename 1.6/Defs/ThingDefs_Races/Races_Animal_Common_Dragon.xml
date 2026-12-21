@@ -6,9 +6,11 @@
   <ThingDef ParentName="DragonRaceBase">
     <defName>Black_Dragon</defName>
     <label>black dragon</label>
-    <description>Black dragons overshadow all other dragons in terms of ferocity, even compared to
-      the red dragon. Which is why they are incredibly hard to tame and very dangerous, simply too
-      wild to use in war. The altar rituals effect these dragons.</description>
+    <description>Black dragons overshadow all other dragons in terms of ferocity, even compared to the red dragon. Which is why they are incredibly hard to tame and very dangerous, simply too wild to use in war. The altar rituals effect these dragons.</description>
+	  <statBases>
+		  <Wildness>0.95</Wildness>
+		  <ToxicResistance>0.6</ToxicResistance>
+	  </statBases>
     <tools>
       <li>
         <label>left claw</label>
@@ -17,7 +19,7 @@
         </capacities>
         <power>15</power>
         <armorPenetration>0.2</armorPenetration>
-        <cooldownTime>1</cooldownTime>
+        <cooldownTime>0.8</cooldownTime>
         <linkedBodyPartsGroup>FrontLeftPaw</linkedBodyPartsGroup>
       </li>
       <li>
@@ -27,7 +29,7 @@
         </capacities>
         <power>15</power>
         <armorPenetration>0.2</armorPenetration>
-        <cooldownTime>1</cooldownTime>
+        <cooldownTime>0.8</cooldownTime>
         <linkedBodyPartsGroup>FrontRightPaw</linkedBodyPartsGroup>
       </li>
       <li>
@@ -35,8 +37,8 @@
         <capacities>
           <li>Bite</li>
         </capacities>
-        <power>19</power>
-        <armorPenetration>0.6</armorPenetration>
+        <power>30</power>
+        <armorPenetration>0.5</armorPenetration>
         <cooldownTime>2</cooldownTime>
         <linkedBodyPartsGroup>Teeth</linkedBodyPartsGroup>
       </li>
@@ -45,9 +47,9 @@
         <capacities>
           <li>Rend</li>
         </capacities>
-        <power>34</power>
+        <power>40</power>
         <armorPenetration>.9</armorPenetration>
-        <cooldownTime>4</cooldownTime>
+        <cooldownTime>3</cooldownTime>
         <linkedBodyPartsGroup>Teeth</linkedBodyPartsGroup>
       </li>
       <li>
@@ -56,8 +58,8 @@
           <li>Scratch</li>
           <li>Stab</li>
         </capacities>
-        <power>5</power>
-        <armorPenetration>.8</armorPenetration>
+        <power>10</power>
+        <armorPenetration>.2</armorPenetration>
         <cooldownTime>1</cooldownTime>
         <linkedBodyPartsGroup>Horns</linkedBodyPartsGroup>
         <surpriseAttack>
@@ -75,9 +77,9 @@
           <li>Scratch</li>
           <li>Cut</li>
         </capacities>
-        <power>5</power>
+        <power>10</power>
         <armorPenetration>.4</armorPenetration>
-        <cooldownTime>5.0</cooldownTime>
+        <cooldownTime>2</cooldownTime>
         <linkedBodyPartsGroup>Tail</linkedBodyPartsGroup>
         <surpriseAttack>
           <extraMeleeDamages>
@@ -94,8 +96,8 @@
           <li>DD_Knockback</li>
         </capacities>
         <power>15</power>
-        <armorPenetration>0.9</armorPenetration>
-        <cooldownTime>1.0</cooldownTime>
+        <armorPenetration>0.2</armorPenetration>
+        <cooldownTime>3</cooldownTime>
         <linkedBodyPartsGroup>Tail</linkedBodyPartsGroup>
         <chanceFactor>.2</chanceFactor>
       </li>
@@ -126,6 +128,7 @@
 
     </comps>
     <race>
+	  <manhunterOnTameFailChance>0.7</manhunterOnTameFailChance>
       <renderTree>DD_Dragon</renderTree>
       <useMeatFrom>Red_Dragon</useMeatFrom>
       <wildBiomes>
@@ -135,7 +138,6 @@
         <TemperateSwamp>0.0043</TemperateSwamp>
         <Grasslands MayRequire="Ludeon.RimWorld.Odyssey">0.001</Grasslands>
         <Glowforest MayRequire="Ludeon.RimWorld.Odyssey">0.001</Glowforest>
-
         <Desert>0.002</Desert>
       </wildBiomes>
     </race>
@@ -177,31 +179,6 @@
               <texPath>Things/Pawn/Animal/BDragon/Flight/Flight4</texPath>
             </variantData>
           </li>
-          <li>
-            <variantPath>Things/Pawn/Animal/BDragon/BDragon1</variantPath>
-            <variantData>
-              <texPath>Things/Pawn/Animal/BDragon/Flight/Flight1</texPath>
-            </variantData>
-          </li>
-          <li>
-            <variantPath>Things/Pawn/Animal/BDragon/BDragon2</variantPath>
-            <variantData>
-              <texPath>Things/Pawn/Animal/BDragon/Flight/Flight2</texPath>
-            </variantData>
-          </li>
-          <li>
-            <variantPath>Things/Pawn/Animal/BDragon/BDragon3</variantPath>
-            <variantData>
-              <texPath>Things/Pawn/Animal/BDragon/Flight/Flight3</texPath>
-            </variantData>
-          </li>
-          <li>
-            <variantPath>Things/Pawn/Animal/BDragon/BDragon4</variantPath>
-            <variantData>
-              <texPath>Things/Pawn/Animal/BDragon/Flight/Flight4</texPath>
-            </variantData>
-          </li>
-          
         </variants>
       </li>
       <li Class="DD.CarryCapacityExtension">
@@ -236,22 +213,6 @@
     <alternateGraphicChance>1</alternateGraphicChance>
     <alternateGraphics>
     <li>
-        <texPath>Things/Pawn/Animal/BDragon/BDragon1</texPath>
-        <weight>0.33</weight>
-      </li>
-      <li>
-        <texPath>Things/Pawn/Animal/BDragon/BDragon2</texPath>
-        <weight>0.11</weight>
-      </li>
-      <li>
-        <texPath>Things/Pawn/Animal/BDragon/BDragon3</texPath>
-        <weight>0.33</weight>
-      </li>
-      <li>
-        <texPath>Things/Pawn/Animal/BDragon/BDragon4</texPath>
-        <weight>0.22</weight>
-      </li>
-      <li>
         <texPath>Things/Pawn/Animal/BDragon/BDragon1</texPath>
         <weight>0.33</weight>
       </li>
@@ -370,7 +331,7 @@
     </lifeStages>
     <modExtensions>
       <li Class="DD.IncidentSpawnConditionExtension">
-        <temperature>31~62</temperature>
+		  <temperature>7~35</temperature>
       </li>
       <li Class="VEF.Abilities.PawnKindAbilityExtension">
         <giveAbilities>
@@ -390,10 +351,10 @@
   <ThingDef ParentName="DragonRaceBase">
     <defName>Blue_Dragon</defName>
     <label>blue dragon</label>
-    <description>Blue dragons are found in colder climates and their main source of energy comes
-      from fish, this is due to the lack of larger prey in those areas. They are known to be a
-      dragon of kinder temper, gladly accepting gifts and offerings. The altar rituals effect these
-      dragons.</description>
+    <description>Blue dragons are found in colder climates and their main source of energy comes from fish, this is due to the lack of larger prey in those areas. They are known to be a dragon of kinder temper, gladly accepting gifts and offerings. The altar rituals effect these dragons.</description>
+	  <statBases>
+		  <Wildness>0.85</Wildness>
+	  </statBases>
     <tools>
       <li>
         <label>left claw</label>
@@ -401,8 +362,8 @@
           <li>Cut</li>
         </capacities>
         <power>18</power>
-        <armorPenetration>0.2</armorPenetration>
-        <cooldownTime>1.5</cooldownTime>
+        <armorPenetration>0.3</armorPenetration>
+        <cooldownTime>1.2</cooldownTime>
         <linkedBodyPartsGroup>FrontLeftPaw</linkedBodyPartsGroup>
 
       </li>
@@ -412,8 +373,8 @@
           <li>Cut</li>
         </capacities>
         <power>18</power>
-        <armorPenetration>0.2</armorPenetration>
-        <cooldownTime>1.5</cooldownTime>
+        <armorPenetration>0.3</armorPenetration>
+        <cooldownTime>1.2</cooldownTime>
         <linkedBodyPartsGroup>FrontRightPaw</linkedBodyPartsGroup>
       </li>
 
@@ -424,7 +385,7 @@
         </capacities>
         <power>20</power>
         <armorPenetration>1.0</armorPenetration>
-        <cooldownTime>6</cooldownTime>
+        <cooldownTime>4</cooldownTime>
         <linkedBodyPartsGroup>Teeth</linkedBodyPartsGroup>
       </li>
       <li>
@@ -453,8 +414,8 @@
           <li>Stab</li>
         </capacities>
         <power>10</power>
-        <armorPenetration>.8</armorPenetration>
-        <cooldownTime>5.0</cooldownTime>
+        <armorPenetration>.5</armorPenetration>
+        <cooldownTime>3.0</cooldownTime>
         <linkedBodyPartsGroup>Horns</linkedBodyPartsGroup>
         <surpriseAttack>
           <extraMeleeDamages>
@@ -471,7 +432,7 @@
           <li>DD_Knockback</li>
         </capacities>
         <power>15</power>
-        <armorPenetration>0.9</armorPenetration>
+        <armorPenetration>0.5</armorPenetration>
         <cooldownTime>1.0</cooldownTime>
         <linkedBodyPartsGroup>Tail</linkedBodyPartsGroup>
         <chanceFactor>.2</chanceFactor>
@@ -503,6 +464,7 @@
     </comps>
 	  
     <race>
+	  <manhunterOnTameFailChance>0.3</manhunterOnTameFailChance>
       <renderTree>DD_Dragon</renderTree>
       <useMeatFrom>Red_Dragon</useMeatFrom>
       <wildBiomes>
@@ -552,31 +514,7 @@
             <variantData>
               <texPath>Things/Pawn/Animal/BLDragon/Flight/Flight4</texPath>
             </variantData>
-          </li>
-          <li>
-            <variantPath>Things/Pawn/Animal/BLDragon/BLDragon1</variantPath>
-            <variantData>
-              <texPath>Things/Pawn/Animal/BLDragon/Flight/Flight1</texPath>
-            </variantData>
-          </li>
-          <li>
-            <variantPath>Things/Pawn/Animal/BLDragon/BLDragon2</variantPath>
-            <variantData>
-              <texPath>Things/Pawn/Animal/BLDragon/Flight/Flight2</texPath>
-            </variantData>
-          </li>
-          <li>
-            <variantPath>Things/Pawn/Animal/BLDragon/BLDragon3</variantPath>
-            <variantData>
-              <texPath>Things/Pawn/Animal/BLDragon/Flight/Flight3</texPath>
-            </variantData>
-          </li>
-          <li>
-            <variantPath>Things/Pawn/Animal/BLDragon/BLDragon4</variantPath>
-            <variantData>
-              <texPath>Things/Pawn/Animal/BLDragon/Flight/Flight4</texPath>
-            </variantData>
-          </li>
+		  </li>
         </variants>
       </li>
       <li Class="DD.CarryCapacityExtension">
@@ -606,22 +544,6 @@
     <alternateGraphicChance>1</alternateGraphicChance>
     <alternateGraphics>
          <li>
-        <texPath>Things/Pawn/Animal/BLDragon/BLDragon1</texPath>
-        <weight>0.33</weight>
-      </li>
-      <li>
-        <texPath>Things/Pawn/Animal/BLDragon/BLDragon2</texPath>
-        <weight>0.11</weight>
-      </li>
-      <li>
-        <texPath>Things/Pawn/Animal/BLDragon/BLDragon3</texPath>
-        <weight>0.33</weight>
-      </li>
-      <li>
-        <texPath>Things/Pawn/Animal/BLDragon/BLDragon4</texPath>
-        <weight>0.22</weight>
-      </li>
-      <li>
         <texPath>Things/Pawn/Animal/BLDragon/BLDragon1</texPath>
         <weight>0.33</weight>
       </li>
@@ -748,15 +670,340 @@
     </modExtensions>
   </PawnKindDef>
 
+	<!-- =========================== Gray Dragon =========================== 
 
-  <!-- =========================== Green Dragon =========================== -->
+	<ThingDef ParentName="DragonRaceBase">
+		<defName>Gray_Dragon</defName>
+		<label>gray dragon</label>
+		<description>Gray dragons hunt solo, buried high within clouds. They will then dive down to their target, ambushing them. Expert flyers with rapid yet deliberate strikes, not even a muffalo can hold them off for long. The altar rituals effect these dragons.</description>
+		<statBases>
+			<Wildness>0.95</Wildness>
+		</statBases>
+		<tools>
+			<li>
+				<label>left claw</label>
+				<capacities>
+					<li>Cut</li>
+				</capacities>
+				<power>14</power>
+				<armorPenetration>0.7</armorPenetration>
+				<cooldownTime>0.8</cooldownTime>
+				<linkedBodyPartsGroup>FrontLeftPaw</linkedBodyPartsGroup>
+			</li>
+
+			<li>
+				<label>right claw</label>
+				<capacities>
+					<li>Cut</li>
+				</capacities>
+				<power>14</power>
+				<armorPenetration>0.7</armorPenetration>
+				<cooldownTime>0.8</cooldownTime>
+				<linkedBodyPartsGroup>FrontRightPaw</linkedBodyPartsGroup>
+			</li>
+
+			<li>
+				<label>toxic bite</label>
+				<capacities>
+					<li>Toxic_Bite</li>
+				</capacities>
+				<power>25</power>
+				<armorPenetration>1.0</armorPenetration>
+				<cooldownTime>3</cooldownTime>
+				<linkedBodyPartsGroup>Teeth</linkedBodyPartsGroup>
+			</li>
+			<li>
+				<label>tail whip</label>
+				<capacities>
+					<li>Scratch</li>
+					<li>Cut</li>
+				</capacities>
+				<power>4</power>
+				<armorPenetration>.4</armorPenetration>
+				<cooldownTime>2</cooldownTime>
+				<linkedBodyPartsGroup>Tail</linkedBodyPartsGroup>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>20</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+			<li>
+				<label>horn</label>
+				<capacities>
+					<li>Scratch</li>
+					<li>Stab</li>
+				</capacities>
+				<power>25</power>
+				<armorPenetration>.8</armorPenetration>
+				<cooldownTime>3.0</cooldownTime>
+				<linkedBodyPartsGroup>Horns</linkedBodyPartsGroup>
+				<surpriseAttack>
+					<extraMeleeDamages>
+						<li>
+							<def>Stun</def>
+							<amount>20</amount>
+						</li>
+					</extraMeleeDamages>
+				</surpriseAttack>
+			</li>
+			<li>
+				<label>DD_Knockback</label>
+				<capacities>
+					<li>DD_Knockback</li>
+				</capacities>
+				<power>10</power>
+				<armorPenetration>0.6</armorPenetration>
+				<cooldownTime>1</cooldownTime>
+				<linkedBodyPartsGroup>Tail</linkedBodyPartsGroup>
+				<chanceFactor>.2</chanceFactor>
+			</li>
+		</tools>
+		<comps>
+			<li Class="VEF.AnimalBehaviours.CompProperties_Draftable">
+				<makeNonFleeingToo>true</makeNonFleeingToo>
+			</li>
+			<li Class="VEF.Apparels.CompProperties_ShieldBubble">
+				<compClass>VEF.Abilities.CompAbilities</compClass>
+				<blockRangedAttack>False</blockRangedAttack>
+				<blockMeleeAttack>False</blockMeleeAttack>
+				<showAlways>True</showAlways>
+			</li>
+
+			<li Class="DD.CompProperties_CrossbredEggLayer">
+				<eggUnfertilizedDef>EggDragonUnfertilized</eggUnfertilizedDef>
+				<eggFertilizedDef>EggGrayDragonFertilized</eggFertilizedDef>
+				<eggFertilizationCountMax>1</eggFertilizationCountMax>
+				<eggLayIntervalDays>40</eggLayIntervalDays>
+				<eggProgressUnfertilizedMax>0.5</eggProgressUnfertilizedMax>
+				<eggCountRange>1</eggCountRange>
+				<failChance>0.25</failChance>
+				<paternalChance>0.5</paternalChance>
+				<maternalChance>0.5</maternalChance>
+			</li>
+
+		</comps>
+		<verbs>
+
+		</verbs>
+		<race>
+			<manhunterOnTameFailChance>0.5</manhunterOnTameFailChance>
+			<renderTree>DD_Dragon</renderTree>
+			<useMeatFrom>Red_Dragon</useMeatFrom>
+			<wildBiomes>
+				<Tundra>0.004</Tundra>
+				<BorealForest>0.003</BorealForest>
+				<ColdBog>0.003</ColdBog>
+				<IceSheet>0.002</IceSheet>
+				<Grasslands MayRequire="Ludeon.RimWorld.Odyssey">0.001</Grasslands>
+				<Glowforest MayRequire="Ludeon.RimWorld.Odyssey">0.001</Glowforest>
+				<GlacialPlain MayRequire="Ludeon.RimWorld.Odyssey">0.001</GlacialPlain>
+			</wildBiomes>
+		</race>
+		<modExtensions>
+			<li Class="DD.WingedFlyerExtension">
+				<flightSpeed>16</flightSpeed>
+				<flyingGraphicData Class="DD.AnimationGraphicData">
+					<texPath>Things/Pawn/Animal/Flight</texPath>
+					<graphicClass>DD.Graphic_Animation</graphicClass>
+					<drawSize>5.2</drawSize>
+					<ticksPerFrame>25</ticksPerFrame>
+					<shadowData>
+						<volume>(2, 1.5, 0.5)</volume>
+						<offset>(0,0,-0.5)</offset>
+					</shadowData>
+				</flyingGraphicData>
+				<variants>
+					<li>
+						<variantPath>Things/Pawn/Animal/GYDragon/GYDragon1</variantPath>
+						<variantData>
+							<texPath>Things/Pawn/Animal/GYDragon/Flight/Flight1</texPath>
+						</variantData>
+					</li>
+					<li>
+						<variantPath>Things/Pawn/Animal/GYDragon/GYDragon2</variantPath>
+						<variantData>
+							<texPath>Things/Pawn/Animal/GYDragon/Flight/Flight2</texPath>
+						</variantData>
+					</li>
+					<li>
+						<variantPath>Things/Pawn/Animal/GYDragon/GYDragon3</variantPath>
+						<variantData>
+							<texPath>Things/Pawn/Animal/GYDragon/Flight/Flight3</texPath>
+						</variantData>
+					</li>
+					<li>
+						<variantPath>Things/Pawn/Animal/GYDragon/GYDragon4</variantPath>
+						<variantData>
+							<texPath>Things/Pawn/Animal/GYDragon/Flight/Flight4</texPath>
+						</variantData>
+					</li>
+				</variants>
+			</li>
+			<li Class="DD.CarryCapacityExtension">
+				<constant>360</constant>
+				<offset>100</offset>
+				<factor>2.4</factor>
+				<cap>1~1000</cap>
+			</li>
+			<li Class="DD.AlternativeRenderingExtension">
+				<pathReplacement>
+					<from>Animal/GYDragon/GYDragon(\d+)</from>
+					<to>Animal/GYDragon/GYDragonB</to>
+				</pathReplacement>
+				<ageRange>0~29</ageRange>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<PawnKindDef ParentName="BaseDragonKind">
+		<defName>Gray_Dragon</defName>
+		<label>gray dragon</label>
+		<race>Gray_Dragon</race>
+		<combatPower>1240</combatPower>
+		<canArriveManhunter>false</canArriveManhunter>
+		<ecoSystemWeight>2</ecoSystemWeight>
+		<alternateGraphicChance>1</alternateGraphicChance>
+		<alternateGraphics>
+			<li>
+				<texPath>Things/Pawn/Animal/GYDragon/GYDragon1</texPath>
+				<weight>0.33</weight>
+			</li>
+			<li>
+				<texPath>Things/Pawn/Animal/GYDragon/GYDragon2</texPath>
+				<weight>0.22</weight>
+			</li>
+			<li>
+				<texPath>Things/Pawn/Animal/GYDragon/GYDragon3</texPath>
+				<weight>0.22</weight>
+			</li>
+			<li>
+				<texPath>Things/Pawn/Animal/GYDragon/GYDragon4</texPath>
+				<weight>0.22</weight>
+			</li>
+		</alternateGraphics>
+		<lifeStages>
+			<li>
+				<label>Gray dragon whelp</label>
+				<labelPlural>Gray dragon whelps</labelPlural>
+				<bodyGraphicData>
+					<texPath>Things/Pawn/Animal/GYDragon/GYDragon1</texPath>
+					<drawSize>2.2</drawSize>
+					<shadowData>
+						<volume>(0.4, 0.3, 0.3)</volume>
+						<offset>(0,0,-0.2)</offset>
+					</shadowData>
+				</bodyGraphicData>
+				<dessicatedBodyGraphicData>
+					<texPath>Things/Pawn/Animal/CDragon_skeleton</texPath>
+					<drawSize>1.5</drawSize>
+				</dessicatedBodyGraphicData>
+			</li>
+			<li>
+				<label>Gray dragon wyrmling</label>
+				<labelPlural>Gray dragon wyrmlings</labelPlural>
+				<bodyGraphicData>
+					<texPath>Things/Pawn/Animal/GYDragon/GYDragon1</texPath>
+					<drawSize>2.6</drawSize>
+					<shadowData>
+						<volume>(0.7, 0.6, 0.4)</volume>
+						<offset>(0,0,-0.25)</offset>
+					</shadowData>
+				</bodyGraphicData>
+				<dessicatedBodyGraphicData>
+					<texPath>Things/Pawn/Animal/CDragon_skeleton</texPath>
+					<drawSize>2</drawSize>
+				</dessicatedBodyGraphicData>
+			</li>
+			<li>
+				<label>Gray dragon</label>
+				<labelPlural>Gray dragons</labelPlural>
+				<bodyGraphicData>
+					<texPath>Things/Pawn/Animal/GYDragon/GYDragon1</texPath>
+					<drawSize>4.0</drawSize>
+					<shadowData>
+						<volume>(1, 0.8, 0.5)</volume>
+						<offset>(0,0,-0.5)</offset>
+					</shadowData>
+				</bodyGraphicData>
+				<dessicatedBodyGraphicData>
+					<texPath>Things/Pawn/Animal/CDragon_skeleton</texPath>
+					<drawSize>3.3</drawSize>
+				</dessicatedBodyGraphicData>
+				<butcherBodyPart>
+					<bodyPartGroup>HornAttackTool</bodyPartGroup>
+					<thing>DragonHorn</thing>
+				</butcherBodyPart>
+			</li>
+			<li>
+				<label>Elder gray dragon</label>
+				<labelPlural>Elder gray dragons</labelPlural>
+				<bodyGraphicData>
+					<texPath>Things/Pawn/Animal/GYDragon/GYDragon1</texPath>
+					<drawSize>4.2</drawSize>
+					<shadowData>
+						<volume>(1, 0.8, 0.5)</volume>
+						<offset>(0,0,-0.5)</offset>
+					</shadowData>
+				</bodyGraphicData>
+				<dessicatedBodyGraphicData>
+					<texPath>Things/Pawn/Animal/CDragon_skeleton</texPath>
+					<drawSize>3.3</drawSize>
+				</dessicatedBodyGraphicData>
+				<butcherBodyPart>
+					<bodyPartGroup>HornAttackTool</bodyPartGroup>
+					<thing>DragonHorn</thing>
+				</butcherBodyPart>
+			</li>
+			<li>
+				<label>Ancient gray dragon</label>
+				<labelPlural>Ancient gray dragons</labelPlural>
+				<bodyGraphicData>
+					<texPath>Things/Pawn/Animal/GYDragon/GYDragon1</texPath>
+					<drawSize>4.2</drawSize>
+					<shadowData>
+						<volume>(1, 0.8, 0.5)</volume>
+						<offset>(0,0,-0.5)</offset>
+					</shadowData>
+				</bodyGraphicData>
+				<dessicatedBodyGraphicData>
+					<texPath>Things/Pawn/Animal/CDragon_skeleton</texPath>
+					<drawSize>3.3</drawSize>
+				</dessicatedBodyGraphicData>
+				<butcherBodyPart>
+					<bodyPartGroup>HornAttackTool</bodyPartGroup>
+					<thing>DragonHorn</thing>
+				</butcherBodyPart>
+			</li>
+		</lifeStages>
+		<modExtensions>
+			<li Class="DD.IncidentSpawnConditionExtension">
+				<temperature>-42~13</temperature>
+			</li>
+			<li Class="VEF.Abilities.PawnKindAbilityExtension">
+				<giveAbilities>
+					<li>DD_DragonJump</li>
+					<li>DD_DragonBreath_Fire</li>
+					<li>DD_DragonSpit_Fire</li>
+					<li>DD_DraconicFlight</li>
+				</giveAbilities>
+				<giveRandomAbilities>false</giveRandomAbilities>
+			</li>
+		</modExtensions>
+	</PawnKindDef> -->
+
+	<!-- =========================== Green Dragon =========================== -->
 
   <ThingDef ParentName="DragonRaceBase">
     <defName>Green_Dragon</defName>
     <label>green dragon</label>
-    <description>Green dragons were one of the first dragons used for war. Common, easy to tame, and
-      easy to train, they were used to transport large amounts of soldiers quickly. The altar
-      rituals effect these dragons.</description>
+    <description>Green dragons were one of the first dragons used for war. Common, easy to tame, and easy to train, they were used to transport large amounts of soldiers quickly. The altar rituals effect these dragons.</description>
+	  <statBases>
+		  <Wildness>0.80</Wildness>
+	  </statBases>
     <tools>
       <li>
         <label>left claw</label>
@@ -765,7 +1012,7 @@
         </capacities>
         <power>18</power>
         <armorPenetration>0.2</armorPenetration>
-        <cooldownTime>1.5</cooldownTime>
+        <cooldownTime>1.2</cooldownTime>
         <linkedBodyPartsGroup>FrontLeftPaw</linkedBodyPartsGroup>
       </li>
 
@@ -776,7 +1023,7 @@
         </capacities>
         <power>18</power>
         <armorPenetration>0.2</armorPenetration>
-        <cooldownTime>1.5</cooldownTime>
+        <cooldownTime>1.2</cooldownTime>
         <linkedBodyPartsGroup>FrontRightPaw</linkedBodyPartsGroup>
       </li>
 
@@ -785,9 +1032,9 @@
         <capacities>
           <li>Toxic_Bite</li>
         </capacities>
-        <power>10</power>
+        <power>30</power>
         <armorPenetration>1.0</armorPenetration>
-        <cooldownTime>9</cooldownTime>
+        <cooldownTime>5</cooldownTime>
         <linkedBodyPartsGroup>Teeth</linkedBodyPartsGroup>
       </li>
       <li>
@@ -816,8 +1063,8 @@
           <li>Stab</li>
         </capacities>
         <power>10</power>
-        <armorPenetration>.8</armorPenetration>
-        <cooldownTime>5.0</cooldownTime>
+        <armorPenetration>.5</armorPenetration>
+        <cooldownTime>3.0</cooldownTime>
         <linkedBodyPartsGroup>Horns</linkedBodyPartsGroup>
         <surpriseAttack>
           <extraMeleeDamages>
@@ -868,6 +1115,7 @@
 
     </verbs>
     <race>
+	  <manhunterOnTameFailChance>0.3</manhunterOnTameFailChance>
       <renderTree>DD_Dragon</renderTree>
       <useMeatFrom>Red_Dragon</useMeatFrom>
       <wildBiomes>
@@ -882,7 +1130,7 @@
     </race>
     <modExtensions>
       <li Class="DD.WingedFlyerExtension">
-        <flightSpeed>16</flightSpeed>
+        <flightSpeed>18</flightSpeed>
         <flyingGraphicData Class="DD.AnimationGraphicData">
           <texPath>Things/Pawn/Animal/Flight</texPath>
           <graphicClass>DD.Graphic_Animation</graphicClass>
@@ -895,30 +1143,6 @@
         </flyingGraphicData>
         <variants>
            <li>
-            <variantPath>Things/Pawn/Animal/GDragon/GDragon1</variantPath>
-            <variantData>
-              <texPath>Things/Pawn/Animal/GDragon/Flight/Flight1</texPath>
-            </variantData>
-          </li>
-          <li>
-            <variantPath>Things/Pawn/Animal/GDragon/GDragon2</variantPath>
-            <variantData>
-              <texPath>Things/Pawn/Animal/GDragon/Flight/Flight2</texPath>
-            </variantData>
-          </li>
-          <li>
-            <variantPath>Things/Pawn/Animal/GDragon/GDragon3</variantPath>
-            <variantData>
-              <texPath>Things/Pawn/Animal/GDragon/Flight/Flight3</texPath>
-            </variantData>
-          </li>
-          <li>
-            <variantPath>Things/Pawn/Animal/GDragon/GDragon4</variantPath>
-            <variantData>
-              <texPath>Things/Pawn/Animal/GDragon/Flight/Flight4</texPath>
-            </variantData>
-          </li>
-          <li>
             <variantPath>Things/Pawn/Animal/GDragon/GDragon1</variantPath>
             <variantData>
               <texPath>Things/Pawn/Animal/GDragon/Flight/Flight1</texPath>
@@ -970,22 +1194,6 @@
     <alternateGraphicChance>1</alternateGraphicChance>
     <alternateGraphics>
      <li>
-        <texPath>Things/Pawn/Animal/GDragon/GDragon1</texPath>
-        <weight>0.33</weight>
-      </li>
-      <li>
-        <texPath>Things/Pawn/Animal/GDragon/GDragon2</texPath>
-        <weight>0.22</weight>
-      </li>
-      <li>
-        <texPath>Things/Pawn/Animal/GDragon/GDragon3</texPath>
-        <weight>0.22</weight>
-      </li>
-      <li>
-        <texPath>Things/Pawn/Animal/GDragon/GDragon4</texPath>
-        <weight>0.22</weight>
-      </li>
-      <li>
         <texPath>Things/Pawn/Animal/GDragon/GDragon1</texPath>
         <weight>0.33</weight>
       </li>
@@ -1117,9 +1325,7 @@
 	<ThingDef ParentName="DragonRaceBase">
 		<defName>Purple_Dragon</defName>
 		<label>purple dragon</label>
-		<description>Purple dragons were originally bred in captivity by combining red and blue
-			varieties. It wasn't until a tribe member, Venn, released them from captivity that they became
-			free, roaming the Rimworld as wild dragons. The altar rituals effect these dragons.</description>
+		<description>Purple dragons were originally bred in captivity on this Rimworld by a mad scientist from a Glitterworld. It wasn't until a tribe member, Venn, released them from captivity that they became free, roaming as wild dragons with a bake in distrust for humans. The altar rituals effect these dragons.</description>
 		<tools>
 			<li>
 				<label>left claw</label>
@@ -1128,7 +1334,7 @@
 				</capacities>
 				<power>18</power>
 				<armorPenetration>0.2</armorPenetration>
-				<cooldownTime>1.5</cooldownTime>
+				<cooldownTime>1.2</cooldownTime>
 				<linkedBodyPartsGroup>FrontLeftPaw</linkedBodyPartsGroup>
 			</li>
 
@@ -1139,7 +1345,7 @@
 				</capacities>
 				<power>18</power>
 				<armorPenetration>0.2</armorPenetration>
-				<cooldownTime>1.5</cooldownTime>
+				<cooldownTime>1.2</cooldownTime>
 				<linkedBodyPartsGroup>FrontRightPaw</linkedBodyPartsGroup>
 			</li>
 
@@ -1159,15 +1365,15 @@
 				<capacities>
 					<li>Skull_Bash</li>
 				</capacities>
-				<power>15</power>
-				<armorPenetration>0.6</armorPenetration>
-				<cooldownTime>6</cooldownTime>
+				<power>30</power>
+				<armorPenetration>0.5</armorPenetration>
+				<cooldownTime>4</cooldownTime>
 				<linkedBodyPartsGroup>Horns</linkedBodyPartsGroup>
 				<surpriseAttack>
 					<extraMeleeDamages>
 						<li>
 							<def>Stun</def>
-							<amount>20</amount>
+							<amount>30</amount>
 						</li>
 					</extraMeleeDamages>
 				</surpriseAttack>
@@ -1181,7 +1387,7 @@
 				</capacities>
 				<power>5</power>
 				<armorPenetration>.4</armorPenetration>
-				<cooldownTime>5.0</cooldownTime>
+				<cooldownTime>2.0</cooldownTime>
 				<linkedBodyPartsGroup>Tail</linkedBodyPartsGroup>
 				<surpriseAttack>
 					<extraMeleeDamages>
@@ -1301,30 +1507,6 @@
 							<texPath>Things/Pawn/Animal/PDragon/Flight/Flight4</texPath>
 						</variantData>
 					</li>
-					<li>
-						<variantPath>Things/Pawn/Animal/PDragon/PDragon1</variantPath>
-						<variantData>
-							<texPath>Things/Pawn/Animal/PDragon/Flight/Flight1</texPath>
-						</variantData>
-					</li>
-					<li>
-						<variantPath>Things/Pawn/Animal/PDragon/PDragon2</variantPath>
-						<variantData>
-							<texPath>Things/Pawn/Animal/PDragon/Flight/Flight2</texPath>
-						</variantData>
-					</li>
-					<li>
-						<variantPath>Things/Pawn/Animal/PDragon/PDragon3</variantPath>
-						<variantData>
-							<texPath>Things/Pawn/Animal/PDragon/Flight/Flight3</texPath>
-						</variantData>
-					</li>
-					<li>
-						<variantPath>Things/Pawn/Animal/PDragon/PDragon4</variantPath>
-						<variantData>
-							<texPath>Things/Pawn/Animal/PDragon/Flight/Flight4</texPath>
-						</variantData>
-					</li>
 				</variants>
 			</li>
 			<li Class="DD.CarryCapacityExtension">
@@ -1352,22 +1534,6 @@
 		<ecoSystemWeight>2</ecoSystemWeight>
 		<alternateGraphicChance>1</alternateGraphicChance>
 		<alternateGraphics>
-			<li>
-				<texPath>Things/Pawn/Animal/PDragon/PDragon1</texPath>
-				<weight>0.33</weight>
-			</li>
-			<li>
-				<texPath>Things/Pawn/Animal/PDragon/PDragon2</texPath>
-				<weight>0.11</weight>
-			</li>
-			<li>
-				<texPath>Things/Pawn/Animal/PDragon/PDragon3</texPath>
-				<weight>0.22</weight>
-			</li>
-			<li>
-				<texPath>Things/Pawn/Animal/PDragon/PDragon4</texPath>
-				<weight>0.33</weight>
-			</li>
 			<li>
 				<texPath>Things/Pawn/Animal/PDragon/PDragon1</texPath>
 				<weight>0.33</weight>
@@ -1495,22 +1661,24 @@
 		</modExtensions>
 	</PawnKindDef>
 	
-  <!-- =========================== Orange Dragon =========================== -->
+  <!-- =========================== Orange Dragon =========================== 
 
   <ThingDef ParentName="DragonRaceBase">
     <defName>DD_Orange_Dragon</defName>
     <label>orange dragon</label>
-    <description>The orange dragon is an exquisitely vibrant race of dragons. Known far and wide for their distinct plumage and vibrant scales, they are known to be
-		some of the more friendly hot climate dragons, unfortunately making poaching and hunting common. The altar rituals effect these dragons.</description>
+    <description>The orange dragon is an exquisitely vibrant race of dragons. Known far and wide for their distinct plumage and vibrant scales, which unfortunately makes poaching and hunting common. The altar rituals effect these dragons.</description>
+	  <statBases>
+		  <Wildness>0.95</Wildness>
+	  </statBases>
     <tools>
       <li>
         <label>left claw</label>
         <capacities>
           <li>Cut</li>
         </capacities>
-        <power>18</power>
+        <power>14</power>
         <armorPenetration>0.2</armorPenetration>
-        <cooldownTime>1.5</cooldownTime>
+        <cooldownTime>1.2</cooldownTime>
         <linkedBodyPartsGroup>FrontLeftPaw</linkedBodyPartsGroup>
       </li>
 
@@ -1519,9 +1687,9 @@
         <capacities>
           <li>Cut</li>
         </capacities>
-        <power>18</power>
+        <power>14</power>
         <armorPenetration>0.2</armorPenetration>
-        <cooldownTime>1.5</cooldownTime>
+        <cooldownTime>1.2</cooldownTime>
         <linkedBodyPartsGroup>FrontRightPaw</linkedBodyPartsGroup>
       </li>
 
@@ -1530,7 +1698,7 @@
         <capacities>
           <li>Bite</li>
         </capacities>
-        <power>35</power>
+        <power>30</power>
         <armorPenetration>0.6</armorPenetration>
         <cooldownTime>3.0</cooldownTime>
         <linkedBodyPartsGroup>Teeth</linkedBodyPartsGroup>
@@ -1541,9 +1709,9 @@
         <capacities>
           <li>Skull_Bash</li>
         </capacities>
-        <power>15</power>
+        <power>20</power>
         <armorPenetration>0.6</armorPenetration>
-        <cooldownTime>6</cooldownTime>
+        <cooldownTime>5</cooldownTime>
         <linkedBodyPartsGroup>Horns</linkedBodyPartsGroup>
         <surpriseAttack>
           <extraMeleeDamages>
@@ -1563,7 +1731,7 @@
         </capacities>
         <power>5</power>
         <armorPenetration>.4</armorPenetration>
-        <cooldownTime>5.0</cooldownTime>
+        <cooldownTime>2.0</cooldownTime>
         <linkedBodyPartsGroup>Tail</linkedBodyPartsGroup>
         <surpriseAttack>
           <extraMeleeDamages>
@@ -1599,7 +1767,7 @@
         <capacities>
           <li>DD_Knockback</li>
         </capacities>
-        <power>15</power>
+        <power>10</power>
         <armorPenetration>0.9</armorPenetration>
         <cooldownTime>1.0</cooldownTime>
         <linkedBodyPartsGroup>Tail</linkedBodyPartsGroup>
@@ -1632,6 +1800,7 @@
     </comps>
 
     <race>
+	  <manhunterOnTameFailChance>0.3</manhunterOnTameFailChance>
       <renderTree>DD_Dragon</renderTree>
       <useMeatFrom>Red_Dragon</useMeatFrom>
 		<wildBiomes>
@@ -1683,30 +1852,6 @@
               <texPath>Things/Pawn/Animal/ODragon/Flight/Flight4</texPath>
             </variantData>
           </li>
-          <li>
-            <variantPath>Things/Pawn/Animal/ODragon/ODragon1</variantPath>
-            <variantData>
-              <texPath>Things/Pawn/Animal/ODragon/Flight/Flight1</texPath>
-            </variantData>
-          </li>
-          <li>
-            <variantPath>Things/Pawn/Animal/ODragon/ODragon2</variantPath>
-            <variantData>
-              <texPath>Things/Pawn/Animal/ODragon/Flight/Flight2</texPath>
-            </variantData>
-          </li>
-          <li>
-            <variantPath>Things/Pawn/Animal/ODragon/ODragon3</variantPath>
-            <variantData>
-              <texPath>Things/Pawn/Animal/ODragon/Flight/Flight3</texPath>
-            </variantData>
-          </li>
-          <li>
-            <variantPath>Things/Pawn/Animal/ODragon/PDragon4</variantPath>
-            <variantData>
-              <texPath>Things/Pawn/Animal/0Dragon/Flight/Flight4</texPath>
-            </variantData>
-          </li>
         </variants>
       </li>
       <li Class="DD.CarryCapacityExtension">
@@ -1735,22 +1880,6 @@
     <alternateGraphicChance>1</alternateGraphicChance>
     <alternateGraphics>
      <li>
-        <texPath>Things/Pawn/Animal/ODragon/ODragon1</texPath>
-        <weight>0.33</weight>
-      </li>
-      <li>
-        <texPath>Things/Pawn/Animal/ODragon/ODragon2</texPath>
-        <weight>0.11</weight>
-      </li>
-      <li>
-        <texPath>Things/Pawn/Animal/ODragon/ODragon3</texPath>
-        <weight>0.22</weight>
-      </li>
-      <li>
-        <texPath>Things/Pawn/Animal/ODragon/ODragon4</texPath>
-        <weight>0.33</weight>
-      </li>
-      <li>
         <texPath>Things/Pawn/Animal/ODragon/ODragon1</texPath>
         <weight>0.33</weight>
       </li>
@@ -1875,17 +2004,17 @@
         <giveRandomAbilities>false</giveRandomAbilities>
       </li>
     </modExtensions>
-  </PawnKindDef>
+  </PawnKindDef> -->
 
   <!-- =========================== Red Dragon =========================== -->
 
   <ThingDef ParentName="DragonRaceBase">
     <defName>Red_Dragon</defName>
     <label>red dragon</label>
-    <description>Red dragons have been known to fight with great strength, making them useful as
-      living war machines. Many escaped their chains due to a tribesman, Curro, secretly freeing
-      them whenever she could. Many have since returned to the wild. The altar rituals effect these
-      dragons.</description>
+    <description>Red dragons have been known to fight with great strength, making them useful as living war machines. Many escaped their chains due to a tribesman, Curro, secretly freeing them whenever she could. Many have since returned to the wild. The altar rituals effect these dragons.</description>
+	  <statBases>
+		  <Wildness>0.95</Wildness>  
+	  </statBases>
     <tools>
       <li>
         <label>left claw</label>
@@ -1894,7 +2023,7 @@
         </capacities>
         <power>25</power>
         <armorPenetration>0.2</armorPenetration>
-        <cooldownTime>2</cooldownTime>
+        <cooldownTime>1.6</cooldownTime>
         <linkedBodyPartsGroup>FrontLeftPaw</linkedBodyPartsGroup>
       </li>
 
@@ -1905,7 +2034,7 @@
         </capacities>
         <power>25</power>
         <armorPenetration>0.2</armorPenetration>
-        <cooldownTime>2</cooldownTime>
+        <cooldownTime>1.6</cooldownTime>
         <linkedBodyPartsGroup>FrontRightPaw</linkedBodyPartsGroup>
       </li>
 
@@ -1915,15 +2044,15 @@
           <li>Scratch</li>
           <li>Cut</li>
         </capacities>
-        <power>15</power>
+        <power>20</power>
         <armorPenetration>.4</armorPenetration>
-        <cooldownTime>5.0</cooldownTime>
+        <cooldownTime>2.0</cooldownTime>
         <linkedBodyPartsGroup>Tail</linkedBodyPartsGroup>
         <surpriseAttack>
           <extraMeleeDamages>
             <li>
               <def>Stun</def>
-              <amount>20</amount>
+              <amount>30</amount>
             </li>
           </extraMeleeDamages>
         </surpriseAttack>
@@ -1936,8 +2065,8 @@
           <li>Stab</li>
         </capacities>
         <power>20</power>
-        <armorPenetration>.8</armorPenetration>
-        <cooldownTime>4.0</cooldownTime>
+        <armorPenetration>.5</armorPenetration>
+        <cooldownTime>3.0</cooldownTime>
         <linkedBodyPartsGroup>Horns</linkedBodyPartsGroup>
         <surpriseAttack>
           <extraMeleeDamages>
@@ -1954,7 +2083,7 @@
         <capacities>
           <li>Pyro_Bite</li>
         </capacities>
-        <power>15</power>
+        <power>30</power>
         <armorPenetration>0.9</armorPenetration>
         <cooldownTime>6.0</cooldownTime>
         <linkedBodyPartsGroup>Teeth</linkedBodyPartsGroup>
@@ -1997,6 +2126,7 @@
     </comps>
 
     <race>
+	  <manhunterOnTameFailChance>0.7</manhunterOnTameFailChance>
       <renderTree>DD_Dragon</renderTree>
       <wildBiomes>
         <TemperateForest>0.001</TemperateForest>
@@ -2024,30 +2154,6 @@
         </flyingGraphicData>
         <variants>
             <li>
-            <variantPath>Things/Pawn/Animal/RDragon/RDragon1</variantPath>
-            <variantData>
-              <texPath>Things/Pawn/Animal/RDragon/Flight/Flight1</texPath>
-            </variantData>
-          </li>
-          <li>
-            <variantPath>Things/Pawn/Animal/RDragon/RDragon2</variantPath>
-            <variantData>
-              <texPath>Things/Pawn/Animal/RDragon/Flight/Flight2</texPath>
-            </variantData>
-          </li>
-          <li>
-            <variantPath>Things/Pawn/Animal/RDragon/RDragon3</variantPath>
-            <variantData>
-              <texPath>Things/Pawn/Animal/RDragon/Flight/Flight3</texPath>
-            </variantData>
-          </li>
-          <li>
-            <variantPath>Things/Pawn/Animal/RDragon/RDragon4</variantPath>
-            <variantData>
-              <texPath>Things/Pawn/Animal/RDragon/Flight/Flight4</texPath>
-            </variantData>
-          </li>
-          <li>
             <variantPath>Things/Pawn/Animal/RDragon/RDragon1</variantPath>
             <variantData>
               <texPath>Things/Pawn/Animal/RDragon/Flight/Flight1</texPath>
@@ -2099,22 +2205,6 @@
     <ecoSystemWeight>2</ecoSystemWeight>
     <alternateGraphicChance>1</alternateGraphicChance>
     <alternateGraphics>
-      <li>
-        <texPath>Things/Pawn/Animal/RDragon/RDragon1</texPath>
-        <weight>0.33</weight>
-      </li>
-      <li>
-        <texPath>Things/Pawn/Animal/RDragon/RDragon2</texPath>
-        <weight>0.22</weight>
-      </li>
-      <li>
-        <texPath>Things/Pawn/Animal/RDragon/RDragon3</texPath>
-        <weight>0.33</weight>
-      </li>
-      <li>
-        <texPath>Things/Pawn/Animal/RDragon/RDragon4</texPath>
-        <weight>0.11</weight>
-      </li>
       <li>
         <texPath>Things/Pawn/Animal/RDragon/RDragon1</texPath>
         <weight>0.33</weight>
@@ -2247,9 +2337,7 @@
   <ThingDef ParentName="DragonRaceBase">
     <defName>White_Dragon</defName>
     <label>white dragon</label>
-    <description>White dragons are a mysterious species, native to the coldest of climates and
-      extremely territorial, they try ward off all who attempt to observe them. The altar rituals
-      effect these dragons.</description>
+    <description>White dragons are a mysterious species, native to the coldest of climates and extremely territorial, they try ward off all who attempt to observe them. If you get past their standoffish nature however their feathers are incredibly soft. The altar rituals effect these dragons.</description>
     <tools>
       <li>
         <label>left claw</label>
@@ -2258,7 +2346,7 @@
         </capacities>
         <power>18</power>
         <armorPenetration>0.2</armorPenetration>
-        <cooldownTime>1.5</cooldownTime>
+        <cooldownTime>1.2</cooldownTime>
         <linkedBodyPartsGroup>FrontLeftPaw</linkedBodyPartsGroup>
       </li>
 
@@ -2269,7 +2357,7 @@
         </capacities>
         <power>18</power>
         <armorPenetration>0.2</armorPenetration>
-        <cooldownTime>1.5</cooldownTime>
+        <cooldownTime>1.2</cooldownTime>
         <linkedBodyPartsGroup>FrontRightPaw</linkedBodyPartsGroup>
       </li>
 
@@ -2278,9 +2366,9 @@
         <capacities>
           <li>Frost_Bite</li>
         </capacities>
-        <power>20</power>
+        <power>30</power>
         <armorPenetration>1.0</armorPenetration>
-        <cooldownTime>6</cooldownTime>
+        <cooldownTime>4</cooldownTime>
         <linkedBodyPartsGroup>Teeth</linkedBodyPartsGroup>
       </li>
 
@@ -2290,8 +2378,8 @@
           <li>Skull_Bash</li>
         </capacities>
         <power>15</power>
-        <armorPenetration>0.6</armorPenetration>
-        <cooldownTime>6</cooldownTime>
+        <armorPenetration>0.5</armorPenetration>
+        <cooldownTime>4</cooldownTime>
         <linkedBodyPartsGroup>Horns</linkedBodyPartsGroup>
         <surpriseAttack>
           <extraMeleeDamages>
@@ -2311,7 +2399,7 @@
         </capacities>
         <power>5</power>
         <armorPenetration>.4</armorPenetration>
-        <cooldownTime>5.0</cooldownTime>
+        <cooldownTime>2.0</cooldownTime>
         <linkedBodyPartsGroup>Tail</linkedBodyPartsGroup>
         <surpriseAttack>
           <extraMeleeDamages>
@@ -2330,8 +2418,8 @@
           <li>Stab</li>
         </capacities>
         <power>10</power>
-        <armorPenetration>.8</armorPenetration>
-        <cooldownTime>5.0</cooldownTime>
+        <armorPenetration>.5</armorPenetration>
+        <cooldownTime>3.0</cooldownTime>
         <linkedBodyPartsGroup>Horns</linkedBodyPartsGroup>
         <surpriseAttack>
           <extraMeleeDamages>
@@ -2380,6 +2468,7 @@
     </comps>
 
     <race>
+	  <nuzzleMtbHours>40</nuzzleMtbHours>
       <renderTree>DD_Dragon</renderTree>
       <useMeatFrom>Red_Dragon</useMeatFrom>
       <wildBiomes>
@@ -2431,30 +2520,6 @@
               <texPath>Things/Pawn/Animal/WDragon/Flight/Flight4</texPath>
             </variantData>
           </li>
-          <li>
-            <variantPath>Things/Pawn/Animal/WDragon/WDragon1</variantPath>
-            <variantData>
-              <texPath>Things/Pawn/Animal/WDragon/Flight/Flight1</texPath>
-            </variantData>
-          </li>
-          <li>
-            <variantPath>Things/Pawn/Animal/WDragon/WDragon2</variantPath>
-            <variantData>
-              <texPath>Things/Pawn/Animal/WDragon/Flight/Flight2</texPath>
-            </variantData>
-          </li>
-          <li>
-            <variantPath>Things/Pawn/Animal/WDragon/WDragon3</variantPath>
-            <variantData>
-              <texPath>Things/Pawn/Animal/WDragon/Flight/Flight3</texPath>
-            </variantData>
-          </li>
-          <li>
-            <variantPath>Things/Pawn/Animal/WDragon/WDragon4</variantPath>
-            <variantData>
-              <texPath>Things/Pawn/Animal/WDragon/Flight/Flight4</texPath>
-            </variantData>
-          </li>
         </variants>
       </li>
       <li Class="DD.CarryCapacityExtension">
@@ -2482,22 +2547,6 @@
     <ecoSystemWeight>2</ecoSystemWeight>
     <alternateGraphicChance>1</alternateGraphicChance>
     <alternateGraphics>
-      <li>
-        <texPath>Things/Pawn/Animal/WDragon/WDragon1</texPath>
-        <weight>0.33</weight>
-      </li>
-      <li>
-        <texPath>Things/Pawn/Animal/WDragon/WDragon2</texPath>
-        <weight>0.22</weight>
-      </li>
-      <li>
-        <texPath>Things/Pawn/Animal/WDragon/WDragon3</texPath>
-        <weight>0.22</weight>
-      </li>
-      <li>
-        <texPath>Things/Pawn/Animal/WDragon/WDragon4</texPath>
-        <weight>0.22</weight>
-      </li>
       <li>
         <texPath>Things/Pawn/Animal/WDragon/WDragon1</texPath>
         <weight>0.33</weight>
@@ -2631,18 +2680,16 @@
   <ThingDef ParentName="DragonRaceBase">
     <defName>Yellow_Dragon</defName>
     <label>yellow dragon</label>
-    <description>Yellow dragons are the newest dragons to have been seen in the wild. A rare
-      dominant mutation created a new strain of dragon that developed into its own race. The altar
-      rituals effect these dragons.</description>
+    <description>Yellow dragons are the newest dragons to have been seen in the wild. A rare dominant mutation created a new strain of dragon that developed into its own race. The altar rituals effect these dragons.</description>
     <tools>
       <li>
         <label>left claw</label>
         <capacities>
           <li>Cut</li>
         </capacities>
-        <power>18</power>
+        <power>8</power>
         <armorPenetration>0.2</armorPenetration>
-        <cooldownTime>1.5</cooldownTime>
+        <cooldownTime>0.6</cooldownTime>
         <linkedBodyPartsGroup>FrontLeftPaw</linkedBodyPartsGroup>
       </li>
 
@@ -2651,9 +2698,9 @@
         <capacities>
           <li>Cut</li>
         </capacities>
-        <power>18</power>
+        <power>8</power>
         <armorPenetration>0.2</armorPenetration>
-        <cooldownTime>1.5</cooldownTime>
+        <cooldownTime>0.6</cooldownTime>
         <linkedBodyPartsGroup>FrontRightPaw</linkedBodyPartsGroup>
       </li>
 
@@ -2662,9 +2709,9 @@
         <capacities>
           <li>Bite</li>
         </capacities>
-        <power>35</power>
+        <power>20</power>
         <armorPenetration>0.6</armorPenetration>
-        <cooldownTime>3.0</cooldownTime>
+        <cooldownTime>1.0</cooldownTime>
         <linkedBodyPartsGroup>Teeth</linkedBodyPartsGroup>
       </li>
 
@@ -2673,15 +2720,15 @@
         <capacities>
           <li>Skull_Bash</li>
         </capacities>
-        <power>15</power>
+        <power>30</power>
         <armorPenetration>0.6</armorPenetration>
-        <cooldownTime>6</cooldownTime>
+        <cooldownTime>4</cooldownTime>
         <linkedBodyPartsGroup>Horns</linkedBodyPartsGroup>
         <surpriseAttack>
           <extraMeleeDamages>
             <li>
               <def>Stun</def>
-              <amount>20</amount>
+              <amount>30</amount>
             </li>
           </extraMeleeDamages>
         </surpriseAttack>
@@ -2693,9 +2740,9 @@
           <li>Scratch</li>
           <li>Cut</li>
         </capacities>
-        <power>5</power>
-        <armorPenetration>.4</armorPenetration>
-        <cooldownTime>5.0</cooldownTime>
+        <power>15</power>
+        <armorPenetration>.9</armorPenetration>
+        <cooldownTime>2.0</cooldownTime>
         <linkedBodyPartsGroup>Tail</linkedBodyPartsGroup>
         <surpriseAttack>
           <extraMeleeDamages>
@@ -2713,15 +2760,15 @@
           <li>Scratch</li>
           <li>Stab</li>
         </capacities>
-        <power>10</power>
-        <armorPenetration>.8</armorPenetration>
-        <cooldownTime>5.0</cooldownTime>
+        <power>6</power>
+        <armorPenetration>.5</armorPenetration>
+        <cooldownTime>2.0</cooldownTime>
         <linkedBodyPartsGroup>Horns</linkedBodyPartsGroup>
         <surpriseAttack>
           <extraMeleeDamages>
             <li>
               <def>Stun</def>
-              <amount>10</amount>
+              <amount>20</amount>
             </li>
           </extraMeleeDamages>
         </surpriseAttack>
@@ -2731,8 +2778,8 @@
         <capacities>
           <li>DD_Knockback</li>
         </capacities>
-        <power>15</power>
-        <armorPenetration>0.9</armorPenetration>
+        <power>20</power>
+        <armorPenetration>1.0</armorPenetration>
         <cooldownTime>1.0</cooldownTime>
         <linkedBodyPartsGroup>Tail</linkedBodyPartsGroup>
         <chanceFactor>.2</chanceFactor>
@@ -2763,6 +2810,7 @@
     </comps>
 
     <race>
+	  <manhunterOnTameFailChance>0.5</manhunterOnTameFailChance>
       <renderTree>DD_Dragon</renderTree>
       <useMeatFrom>Red_Dragon</useMeatFrom>
       <wildBiomes>
@@ -2789,30 +2837,6 @@
         </flyingGraphicData>
         <variants>
          <li>
-            <variantPath>Things/Pawn/Animal/YDragon/YDragon1</variantPath>
-            <variantData>
-              <texPath>Things/Pawn/Animal/YDragon/Flight/Flight1</texPath>
-            </variantData>
-          </li>
-          <li>
-            <variantPath>Things/Pawn/Animal/YDragon/YDragon2</variantPath>
-            <variantData>
-              <texPath>Things/Pawn/Animal/YDragon/Flight/Flight2</texPath>
-            </variantData>
-          </li>
-          <li>
-            <variantPath>Things/Pawn/Animal/YDragon/YDragon3</variantPath>
-            <variantData>
-              <texPath>Things/Pawn/Animal/YDragon/Flight/Flight3</texPath>
-            </variantData>
-          </li>
-          <li>
-            <variantPath>Things/Pawn/Animal/YDragon/YDragon4</variantPath>
-            <variantData>
-              <texPath>Things/Pawn/Animal/YDragon/Flight/Flight4</texPath>
-            </variantData>
-          </li>
-          <li>
             <variantPath>Things/Pawn/Animal/YDragon/YDragon1</variantPath>
             <variantData>
               <texPath>Things/Pawn/Animal/YDragon/Flight/Flight1</texPath>
@@ -2864,22 +2888,6 @@
     <alternateGraphicChance>1</alternateGraphicChance>
     <alternateGraphics>
      <li>
-        <texPath>Things/Pawn/Animal/YDragon/YDragon1</texPath>
-        <weight>0.33</weight>
-      </li>
-      <li>
-        <texPath>Things/Pawn/Animal/YDragon/YDragon2</texPath>
-        <weight>0.22</weight>
-      </li>
-      <li>
-        <texPath>Things/Pawn/Animal/YDragon/YDragon3</texPath>
-        <weight>0.11</weight>
-      </li>
-      <li>
-        <texPath>Things/Pawn/Animal/YDragon/YDragon4</texPath>
-        <weight>0.33</weight>
-      </li>
-      <li>
         <texPath>Things/Pawn/Animal/YDragon/YDragon1</texPath>
         <weight>0.33</weight>
       </li>
