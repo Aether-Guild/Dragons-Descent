@@ -5,7 +5,7 @@
 	<ThingDef ParentName="MakeableDrugPillBase">
 		<defName>MoonStone</defName>
 		<label>moon stone</label>
-		<description>The moon stone is not a stone but is a hardend type of pill created by drying jewel berries, crushing them, then pressing the powder into a large blue circular pill. Humans cannot injest this however as the pill is the size of a dessert plate and any smaller pills would require such accuracy to create lest the aging process would go on until only bones remained. Only dragons can safely be admistered this drug due to their size and fundamentum. Adds 3~5 years.</description>
+		<description>The moon stone is not a stone but is a hardend type of pill created by drying jewel berries, crushing them, then pressing the powder into a large blue circular pill. Humans cannot injest this however as the pill is the size of a dessert plate and any smaller pills would require such accuracy to create lest the aging process would go on until only bones remained. Only dragons can safely be admistered this drug due to their size and fundamentum. Adds 8~12 years.</description>
 		<graphicData>
 			<texPath>Things/Item/Special/MoonStone</texPath>
 			<graphicClass>Graphic_StackCount</graphicClass>
@@ -53,7 +53,7 @@
 			</recipeUsers>
 		</recipeMaker>
 		<costList>
-			<JewelBerries>9</JewelBerries>
+			<JewelBerries>16</JewelBerries>
 		</costList>
 		<comps>
 			<li Class="CompProperties_Drug">
@@ -75,10 +75,10 @@
 			<li Class="DD.HediffCompProperties_ModifyAge">
 				<updateMethod>AddAge</updateMethod>
 				<ageAdjustment>
-					<years>2~3</years>
+					<years>8~12</years>
 				</ageAdjustment>
 				<duration>
-					<hours>6~12</hours>
+					<hours>32~48</hours>
 				</duration>
 			</li>
 		</comps>

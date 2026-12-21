@@ -5,7 +5,7 @@
 	<ThingDef ParentName="MakeableDrugPillBase">
 		<defName>DraconicAmbrosia</defName>
 		<label>draconic ambrosia</label>
-		<description>This rare drug is based off of ambrosia, granting intoxicating effects to those who injest it. However its main purpose is not for pleasure but for aging, specifically dragons.\nDragons will age from it due to their unique organ, the fundamentum, being able to properly process the drug. All other races will remain unaffected, other than slightly more potent ambrosia warmth. Adds 5~8 years.</description>
+		<description>This rare drug is based off of ambrosia, granting intoxicating effects to those who injest it. However its main purpose is not for pleasure but for aging, specifically dragons.\nDragons will age from it due to their unique organ, the fundamentum, being able to properly process the drug. All other races will remain unaffected, other than slightly more potent ambrosia warmth. Adds 15~18 years.</description>
 		<graphicData>
 			<texPath>Things/Item/Special/DraconicAmbrosia</texPath>
 			<graphicClass>Graphic_StackCount</graphicClass>
@@ -58,7 +58,7 @@
 			</recipeUsers>
 		</recipeMaker>
 		<costList>
-			<Ambrosia>7</Ambrosia>
+			<Ambrosia>15</Ambrosia>
 		</costList>
 		<comps>
 			<li Class="CompProperties_Drug">
@@ -84,10 +84,10 @@
 			<li Class="DD.HediffCompProperties_ModifyAge">
 				<updateMethod>AddAge</updateMethod>
 				<ageAdjustment>
-					<years>5~8</years>
+					<years>15~18</years>
 				</ageAdjustment>
 				<duration>
-					<hours>6~12</hours>
+					<hours>48~60</hours>
 				</duration>
 			</li>
 		</comps>
