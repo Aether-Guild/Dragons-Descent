@@ -149,6 +149,33 @@
       </li>
     </comps>
   </ThingDef>
+	<!-- =========================== Gray Dragon Egg =========================== 
+	<ThingDef ParentName="DEggFertBase">
+		<defName>EggGrayDragonFertilized</defName>
+		<label>gray dragon egg (fert.)</label>
+		<description>Dull gray eggs, blending in with the rocks on mountains. Comes from the skyborn gray dragon.</description>
+		<graphicData>
+			<texPath>Things/Item/Resource/AnimalProduct/DragonEgg</texPath>
+			<color>(68,68,68)</color>
+			<drawSize>1</drawSize>
+		</graphicData>
+		<statBases>
+			<Beauty>12</Beauty>
+			<Mass>12.25</Mass>
+			<Flammability>0</Flammability>
+			<MarketValue>2500</MarketValue>
+		</statBases>
+		<stuffProps>
+			<color>(68,68,68)</color>
+			<commonality>0.012</commonality>
+		</stuffProps>
+		<comps>
+			<li Class="CompProperties_Hatcher">
+				<hatcherDaystoHatch>42</hatcherDaystoHatch>
+				<hatcherPawn>Gray_Dragon</hatcherPawn>
+			</li>
+		</comps>
+	</ThingDef> -->
         <!-- =========================== Green Dragon Egg =========================== -->
      <ThingDef ParentName="DEggFertBase">
     <defName>EggGreenDragonFertilized</defName>
@@ -203,11 +230,11 @@
       </li>
     </comps>
   </ThingDef>
-	        <!-- =========================== Orange Dragon Egg =========================== -->
+	        <!-- =========================== Orange Dragon Egg ===========================
      <ThingDef ParentName="DEggFertBase">
     <defName>EggOrangeDragonFertilized</defName>
-    <label>purple dragon egg (fert.)</label>
-    <description>Vibrant orange eggs, teetering on neon, it is a wonder how these eggs don't get stolen more often. Come from the sunny orange dragon.</description>
+    <label>orange dragon egg (fert.)</label>
+    <description>Vibrant orange eggs, teetering on neon, it is a wonder how these eggs don't get stolen more often. Comes from the sunny orange dragon.</description>
     <graphicData>
       <texPath>Things/Item/Resource/AnimalProduct/DragonEgg</texPath>
       <color>(224,126,23)</color>
@@ -229,7 +256,8 @@
         <hatcherPawn>DD_Orange_Dragon</hatcherPawn>
       </li>
     </comps>
-  </ThingDef>
+  </ThingDef> -->
+
         <!-- =========================== Purple Dragon Egg =========================== -->
      <ThingDef ParentName="DEggFertBase">
     <defName>EggPurpleDragonFertilized</defName>
