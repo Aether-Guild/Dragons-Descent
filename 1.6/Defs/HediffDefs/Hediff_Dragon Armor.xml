@@ -1,0 +1,163 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<!--  ============Dragon Plate Armor=========== -->
+	<HediffDef MayRequire="aelanna.simpleanimalgear" ParentName="ImplantHediffBase">
+		<defName>DD_DragonPlateArmor</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<label>dragon plate armor</label>
+		<description>This dragon is wearing bulky plate armor, still allows for short flight though.</description>
+		<descriptionHyperlinks>
+			<ThingDef>DD_DragonPlateArmor</ThingDef>
+		</descriptionHyperlinks>
+		<stages>
+			<li>
+				<statOffsets>
+					<MoveSpeed>-0.3</MoveSpeed>
+					<ArmorRating_Sharp>1.00</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.6</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.1</ArmorRating_Heat>
+				</statOffsets>
+			</li>
+		</stages>
+		<comps>
+			<li Class="SimpleAnimalGear.HediffCompProperties_AnimalGear">
+				<removable>true</removable>
+			</li>
+		</comps>
+		<renderNodeProperties>
+			<li Class="PawnRenderNodeProperties">
+				<nodeClass>SimpleAnimalGear.PawnRenderNode_AnimalGear</nodeClass>
+				<texPath>Things/Pawn/Animal/DGear/DPlateBody/DPlateBody</texPath>
+				<parentTagDef>Body</parentTagDef>
+				<pawnType>NonHumanlikeOnly</pawnType>
+				<drawData>
+					<defaultData>
+						<layer>1</layer>
+					</defaultData>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+	</HediffDef>
+
+	<!--  ============Dragon Plate Helmet=========== -->
+	<HediffDef MayRequire="aelanna.simpleanimalgear" ParentName="ImplantHediffBase">
+		<defName>DD_DragonPlateHelmet</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<label>dragon plate armor</label>
+		<description>This dragon is wearing a metal helmet and neck protection, no pets.</description>
+		<descriptionHyperlinks>
+			<ThingDef>DD_DragonPlateHelmet</ThingDef>
+		</descriptionHyperlinks>
+		<stages>
+			<li>
+				<statOffsets>
+					<MoveSpeed>-0.1</MoveSpeed>
+					<ArmorRating_Sharp>0.3</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.2</ArmorRating_Blunt>
+				</statOffsets>
+			</li>
+		</stages>
+		<comps>
+			<li Class="SimpleAnimalGear.HediffCompProperties_AnimalGear">
+				<removable>true</removable>
+			</li>
+		</comps>
+		<renderNodeProperties>
+			<li Class="PawnRenderNodeProperties">
+				<nodeClass>SimpleAnimalGear.PawnRenderNode_AnimalGear</nodeClass>
+				<texPath>Things/Pawn/Animal/DGear/DPlateHead/DPlateHead</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<pawnType>NonHumanlikeOnly</pawnType>
+				<drawData>
+					<defaultData>
+						<layer>2</layer>
+					</defaultData>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+	</HediffDef>
+
+	<!--  ============Dragon Saddle=========== -->
+	<HediffDef MayRequire="aelanna.simpleanimalgear" ParentName="ImplantHediffBase">
+		<defName>DD_DragonSaddle</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<label>dragon saddler</label>
+		<description>Dragon saddle.</description>
+		<descriptionHyperlinks>
+			<ThingDef>DD_DragonSaddle</ThingDef>
+		</descriptionHyperlinks>
+		<stages>
+			<li>
+				<statOffsets>
+					<MoveSpeed>+0.1</MoveSpeed>
+					<ArmorRating_Blunt>0.2</ArmorRating_Blunt>
+				</statOffsets>
+			</li>
+		</stages>
+		<comps>
+			<li Class="SimpleAnimalGear.HediffCompProperties_AnimalGear">
+				<removable>true</removable>
+			</li>
+		</comps>
+		<renderNodeProperties>
+			<li Class="PawnRenderNodeProperties">
+				<nodeClass>SimpleAnimalGear.PawnRenderNode_AnimalGear</nodeClass>
+				<texPath>Things/Pawn/Animal/DGear/DDSaddle/DDSaddle</texPath>
+				<parentTagDef>Body</parentTagDef>
+				<pawnType>NonHumanlikeOnly</pawnType>
+				<drawData>
+					<defaultData>
+						<layer>1</layer>
+					</defaultData>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+	</HediffDef>
+
+	<!--  ============Senescence Collar=========== -->
+	<HediffDef MayRequire="aelanna.simpleanimalgear" ParentName="ImplantHediffBase">
+		<defName>DD_SenescenceCollar</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<label>senescence collar</label>
+		<description>This dragon is wearing a senescence collar.</description>
+		<descriptionHyperlinks>
+			<ThingDef>DD_SenescenceCollar</ThingDef>
+		</descriptionHyperlinks>
+		<stages>
+			<li>
+				<statOffsets>
+					<ArmorRating_Blunt>0.2</ArmorRating_Blunt>
+				</statOffsets>
+			</li>
+		</stages>
+		<comps>
+			<li Class="SimpleAnimalGear.HediffCompProperties_AnimalGear">
+				<removable>true</removable>
+			</li>
+
+			<!--<li Class="DD.HediffCompProperties_ModifyAge">
+				<updateMethod>AddAge</updateMethod>
+				<ageAdjustment>
+					<years>300</years>
+				</ageAdjustment>
+				<duration>
+					<hours>500</hours>
+				</duration>
+			</li> -->
+		</comps>
+		<renderNodeProperties>
+			<li Class="PawnRenderNodeProperties">
+				<nodeClass>SimpleAnimalGear.PawnRenderNode_AnimalGear</nodeClass>
+				<texPath>Things/Pawn/Animal/DGear/DDSenescenceCollar/DDSenescenceCollar</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<pawnType>NonHumanlikeOnly</pawnType>
+				<drawData>
+					<defaultData>
+						<layer>2</layer>
+					</defaultData>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+	</HediffDef>
+	
+</Defs>
