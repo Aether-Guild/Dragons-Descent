@@ -22,13 +22,13 @@
     </comps>
     <uiIconScale>1.2</uiIconScale>
     <techLevel>Medieval</techLevel>
-    <costStuffCount>180</costStuffCount>
+    <costStuffCount>160</costStuffCount>
     <relicChance>3</relicChance>
     <weaponTags>
       <li>MedievalMeleeDecent</li>
     </weaponTags>
     <statBases>
-      <MarketValue>2300</MarketValue>
+  
       <WorkToMake>24000</WorkToMake>
       <Mass>2.5</Mass>
     </statBases>
@@ -143,7 +143,6 @@
       <li>MedievalMeleeDecent</li>
     </weaponTags>
     <statBases>
-      <MarketValue>2200</MarketValue>
       <WorkToMake>18000</WorkToMake>
       <Mass>1.8</Mass>
     </statBases>
@@ -270,7 +269,7 @@
       <li>MedievalMeleeDecent</li>
     </weaponTags>
     <statBases>
-      <MarketValue>1100</MarketValue>
+
       <WorkToMake>20000</WorkToMake>
       <Mass>3.5</Mass>
     </statBases>
@@ -336,7 +335,7 @@
     <costStuffCount>50</costStuffCount>
     <relicChance>3</relicChance>
     <statBases>
-      <MarketValue>1600</MarketValue>
+
       <Mass>0.7</Mass>
     </statBases>
     <equippedAngleOffset>-45</equippedAngleOffset>
