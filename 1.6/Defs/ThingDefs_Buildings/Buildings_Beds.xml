@@ -149,7 +149,7 @@
 			<Flammability>0.5</Flammability>
 			<WorkToBuild>1000</WorkToBuild>
 			<Mass>70</Mass>
-			<BedRestEffectiveness>2.5</BedRestEffectiveness>
+			<BedRestEffectiveness>1.5</BedRestEffectiveness>
 			<Comfort>2</Comfort>
 			<ImmunityGainSpeedFactor>1.86</ImmunityGainSpeedFactor>
 			<SurgerySuccessChanceFactor>2</SurgerySuccessChanceFactor>
