@@ -1,10 +1,11 @@
-﻿using RimWorld;
+﻿using System;
+using RimWorld;
 using Verse;
 namespace DD
 {
     public static class AgeUtils
     {
-        public enum AgeUpdateMethod { AddAge, SetAge }
+        public enum AgeUpdateMethod { AddAge, SetAge, MultAge }
 
         public static long YearsToTicks(float years)
         {
@@ -81,6 +82,22 @@ namespace DD
             {
                 BatchedAddTicks(pawn, ticks);
             }
+        }
+
+        //Takes back some of the aging a pawn has already done, but never crosses back over a birthday.
+        //Otherwise the pawn would have the same birthday (and its health effects) again.
+        //Returns the ticks actually removed.
+        public static long RewindWithinCurrentYear(Pawn pawn, long ticks)
+        {
+            long age = pawn.ageTracker.AgeBiologicalTicks;
+            long removed = Math.Min(ticks, age % GenDate.TicksPerYear);
+
+            if (removed > 0)
+            {
+                pawn.ageTracker.AgeBiologicalTicks = age - removed;
+            }
+
+            return removed;
         }
     }
 }
